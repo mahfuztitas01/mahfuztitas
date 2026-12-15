@@ -1,0 +1,103 @@
+{
+  "heroName": "Md. Mahfuz Hossen Titas",
+  "heroTitle": "Network Engineer | ISP & Corporate Solutions",
+  "heroTagline": "Complete Engineering Support for ISP and Corporate Network",
+  "heroIntro": "MikroTik, OLT/FTTx, CCTV/NVR and multi-site corporate networks — designed, configured and monitored end to end, with uptime as the promise.",
+  "stats": [
+    {
+      "value": "500+",
+      "label": "IP cameras managed"
+    },
+    {
+      "value": "1,700+",
+      "label": "PPPoE users supported"
+    },
+    {
+      "value": "5+",
+      "label": "Corporate / factory networks"
+    }
+  ],
+  "servicesHeading": "My Services — Pick Yours",
+  "servicesIntro": "Complete engineering support for ISP owners, corporate offices and group of industries.",
+  "services": [
+    {
+      "title": "ISP Business Support",
+      "desc": "For internet service providers who need a stable, fast core and happy PPPoE users.",
+      "points": [
+        "MikroTik PPPoE, bandwidth / QoS, VLAN & firewall",
+        "Load balancing and multi-WAN failover",
+        "Multi-vendor OLT configuration (FTTx)",
+        "Fiber splitter best-practice guidance"
+      ]
+    },
+    {
+      "title": "Corporate Office",
+      "desc": "Office network, Wi-Fi and CCTV that simply keep working, every day.",
+      "points": [
+        "Computer, internet & email support",
+        "Multi-vendor CCTV — 4 to 256-channel NVR",
+        "Office network & Wi-Fi planning",
+        "Server rack, UPS & access control"
+      ]
+    },
+    {
+      "title": "Group of Industries",
+      "desc": "Multi-site networks run like one — central monitoring, one point of responsibility.",
+      "points": [
+        "Multi-site network & VPN between branches",
+        "Central CCTV & NOC monitoring",
+        "Enterprise security & server room setup",
+        "IT audit and consultancy"
+      ]
+    }
+  ],
+  "packagesHeading": "Support Plans — Whichever Way Suits You",
+  "packagesIntro": "Clear prices, no surprises. Message on WhatsApp to book.",
+  "packages": [
+    {
+      "name": "Quick Support",
+      "price": "৳1,000",
+      "note": "Short remote help for one problem"
+    },
+    {
+      "name": "One-Time Remote Fix",
+      "price": "৳1,500",
+      "note": "Full remote diagnosis and fix"
+    },
+    {
+      "name": "On-Site Visit",
+      "price": "৳3,000",
+      "note": "+ Travel fare extra — confirmed before booking"
+    },
+    {
+      "name": "Monthly Remote Support",
+      "price": "৳10,000",
+      "note": "Ongoing remote support, every month"
+    },
+    {
+      "name": "Full Project",
+      "price": "Custom Quote",
+      "note": "Complete setup — quote via WhatsApp"
+    }
+  ],
+  "careerHeading": "Career & Education",
+  "careerLines": [
+    "Network Engineer (Assistant Officer), IT Department — Akij Agro Feed Factory Limited · 20 Nov 2025 – Present",
+    "Deputy Assistant Engineer (NOC) — Triangle Services Limited, Gulshan-1, Dhaka · 1 Oct 2024 – 18 Nov 2025",
+    "NOC operations: monitoring, investigation, troubleshooting, incident response, reporting and escalation"
+  ],
+  "educationLines": [
+    "Sonargaon University — currently studying",
+    "Diploma in Computer Science and Technology — Chapainawabganj Polytechnic Institute (2024, CGPA 3.31)",
+    "SSC in Computer & Information Technology — Laxmanhati High School, Natore (2020, GPA 4.96)",
+    "European IT Institute — CCNA, MTCNA, MTCRE, FTTx Deployment (OLT), CCTV Surveillance System"
+  ],
+  "contactHeading": "Let's Talk About Your Network",
+  "contactText": "Tell me your client count, router/OLT model and the problem — I will reply with the right plan and price.",
+  "email": "mahfuztitas01@gmail.com",
+  "mobileDisplay": "+880 1738-607973",
+  "mobileIntl": "8801738607973",
+  "location": "Bagbari, Bandar, Narayanganj, Bangladesh",
+  "footerTagline": "Network Engineer — ISP & Corporate Network Solutions",
+  "footerNote": "MikroTik · Cisco · UniFi · Ruijie · OLT/FTTx · CCTV/NVR"
+}
